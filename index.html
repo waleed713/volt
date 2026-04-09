@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div class="scan-line"></div>
+ 
+<!-- NAV -->
+<nav>
+  <div class="logo">VOLT</div>
+  <ul class="nav-links">
+    <li><a href="#features">Technology</a></li>
+    <li><a href="#charging">Charging</a></li>
+    <li><a href="#specs">Specs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-cta"><span>Order Now</span></button>
+</nav>
+ 
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="grid-bg"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+ 
+  <p class="hero-eyebrow">Next Generation Electric Vehicle</p>
+  <h1 class="hero-title">
+    <span class="line1">DRIVE THE</span>
+    <span class="line2">FUTURE</span>
+  </h1>
+  <p class="hero-sub">Zero emissions. Maximum performance. The VOLT Series redefines what electric mobility means for the next decade.</p>
+  <div class="hero-actions">
+    <button class="btn-primary">Explore Model</button>
+    <button class="btn-ghost">Watch Film</button>
+  </div>
+ 
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span class="scroll-label">Scroll</span>
+  </div>
+</section>
+ 
+<!-- STATS -->
+<div class="stats-band" id="stats">
+  <div class="stat-item">
+    <span class="stat-num"><span class="counter" data-target="0.2" data-decimal="1">0.0</span><span class="stat-unit">s</span></span>
+    <p class="stat-label">0–60 mph</p>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num"><span class="counter" data-target="620" data-decimal="0">0</span><span class="stat-unit">km</span></span>
+    <p class="stat-label">Range</p>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num"><span class="counter" data-target="1200" data-decimal="0">0</span><span class="stat-unit">hp</span></span>
+    <p class="stat-label">Peak Power</p>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num"><span class="counter" data-target="18" data-decimal="0">0</span><span class="stat-unit">min</span></span>
+    <p class="stat-label">10–80% Charge</p>
+  </div>
+</div>
+ 
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div>
+    <span class="section-tag">Core Technology</span>
+    <h2 class="section-title">ENGINEERED FOR<br><span class="accent">PRECISION</span></h2>
+    <p class="section-sub">Every component of the VOLT is designed with one goal: to push the boundaries of what electric vehicles can achieve.</p>
+  </div>
+ 
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </div>
+      <h3 class="feat-title">Dual Motor AWD</h3>
+      <p class="feat-desc">Independent front and rear motors deliver instant torque to all four wheels simultaneously, maximizing grip and control.</p>
+      <span class="feat-num">01</span>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M7 7V5a5 5 0 0110 0v2"/></svg>
+      </div>
+      <h3 class="feat-title">Solid-State Battery</h3>
+      <p class="feat-desc">Next-gen 140kWh solid-state battery pack with thermal management ensures peak performance in any climate.</p>
+      <span class="feat-num">02</span>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+      </div>
+      <h3 class="feat-title">AI Autopilot</h3>
+      <p class="feat-desc">12 cameras, 5 radar units, and edge AI processing at 144 TOPS enable full self-driving capability on every road.</p>
+      <span class="feat-num">03</span>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3 class="feat-title">Adaptive Chassis</h3>
+      <p class="feat-desc">Active air suspension with 4-corner independent damping reads road conditions 500 times per second.</p>
+      <span class="feat-num">04</span>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+      </div>
+      <h3 class="feat-title">Neural HUD</h3>
+      <p class="feat-desc">Augmented reality head-up display overlays real-time navigation, hazard detection, and performance data on your windshield.</p>
+      <span class="feat-num">05</span>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <h3 class="feat-title">V2G Technology</h3>
+      <p class="feat-desc">Vehicle-to-grid bi-directional charging lets your VOLT power your home, earn credits, and balance the energy grid.</p>
+      <span class="feat-num">06</span>
+    </div>
+  </div>
+</section>
+ 
+<!-- CHARGING -->
+<section class="charging" id="charging">
+  <div class="charging-content">
+    <div>
+      <span class="section-tag">Power Network</span>
+      <h2 class="section-title">CHARGE AT<br><span class="accent">LIGHTNING</span><br>SPEED</h2>
+      <p class="section-sub" style="margin-top:16px">The VOLT Supercharger network delivers 350kW peak charging, adding up to 300km of range every 10 minutes. Never wait long again.</p>
+      <div class="charge-bars">
+        <div class="charge-bar-item">
+          <div class="charge-bar-label">
+            <span>Supercharger Speed</span>
+            <span>350 kW</span>
+          </div>
+          <div class="charge-bar-track"><div class="charge-bar-fill" data-width="95"></div></div>
+        </div>
+        <div class="charge-bar-item">
+          <div class="charge-bar-label">
+            <span>Home Charging</span>
+            <span>22 kW</span>
+          </div>
+          <div class="charge-bar-track"><div class="charge-bar-fill" data-width="40"></div></div>
+        </div>
+        <div class="charge-bar-item">
+          <div class="charge-bar-label">
+            <span>Battery Efficiency</span>
+            <span>97.4%</span>
+          </div>
+          <div class="charge-bar-track"><div class="charge-bar-fill" data-width="97"></div></div>
+        </div>
+        <div class="charge-bar-item">
+          <div class="charge-bar-label">
+            <span>Regen Braking Recovery</span>
+            <span>82%</span>
+          </div>
+          <div class="charge-bar-track"><div class="charge-bar-fill" data-width="82"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="charging-visual">
+      <div class="ring ring3"></div>
+      <div class="ring ring2"></div>
+      <div class="ring ring1"></div>
+      <div class="battery-outer">
+        <div class="battery-tip"></div>
+        <div class="battery-fill"></div>
+        <div class="battery-pct" id="battPct">0%</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- SPECS -->
+<section class="specs" id="specs">
+  <div class="specs-header">
+    <div>
+      <span class="section-tag">Full Specifications</span>
+      <h2 class="section-title">VOLT<br><span class="accent">APEX</span></h2>
+    </div>
+    <p style="color: var(--muted); font-size: 14px; max-width: 280px; line-height: 1.7; font-weight: 300;">Every number tells a story of engineering excellence. Hover over specs to explore.</p>
+  </div>
+  <table class="specs-table">
+    <tr>
+      <td>Acceleration (0–60 mph)</td>
+      <td class="specs-highlight">1.89s</td>
+    </tr>
+    <tr>
+      <td>Top Speed</td>
+      <td class="specs-highlight">322 km/h</td>
+    </tr>
+    <tr>
+      <td>Range (WLTP)</td>
+      <td class="specs-highlight">620 km</td>
+    </tr>
+    <tr>
+      <td>Battery Capacity</td>
+      <td>140 kWh — Solid-State NMC</td>
+    </tr>
+    <tr>
+      <td>Peak Power Output</td>
+      <td class="specs-highlight">883 kW / 1,200 hp</td>
+    </tr>
+    <tr>
+      <td>Peak Torque</td>
+      <td>1,960 Nm</td>
+    </tr>
+    <tr>
+      <td>Charging (DC Fast)</td>
+      <td>350 kW — 10–80% in 18 min</td>
+    </tr>
+    <tr>
+      <td>Drag Coefficient</td>
+      <td>Cd 0.18</td>
+    </tr>
+    <tr>
+      <td>Curb Weight</td>
+      <td>2,140 kg</td>
+    </tr>
+    <tr>
+      <td>Autopilot Hardware</td>
+      <td>Full Self-Drive — 144 TOPS</td>
+    </tr>
+  </table>
+</section>
+ 
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="cta-glow"></div>
+  <h2 class="cta-title">
+    <span class="cta-line1">THE FUTURE IS</span>
+    <span class="cta-line2">ELECTRIC</span>
+  </h2>
+  <p class="cta-sub">Reserve your VOLT Apex today. Deliveries begin Q2 2026.</p>
+  <div class="cta-actions">
+    <button class="btn-primary" style="font-size:13px;padding:18px 56px">Reserve Now</button>
+    <button class="btn-ghost" style="font-size:13px;padding:18px 56px">Configure</button>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">VOLT</div>
+  <p class="footer-copy">© 2026 VOLT Electric. All rights reserved.</p>
+  <p class="footer-copy" style="opacity:0.5">Zero Emissions. Full Power.</p>
+</footer>
+<script src="scrip.js"></script>
+</body>
+</html>
